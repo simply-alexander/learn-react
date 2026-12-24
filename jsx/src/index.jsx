@@ -1,5 +1,5 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import { createRoot } from "react-dom/client";
 
 const buttonText = 'Click Here!';
 const style = { backgroundColor: 'blue', color: 'white' };
@@ -8,7 +8,7 @@ class App extends React.Component {
   render() {
     return (
       <div>
-        <label className="label" for="name">
+        <label className="label" htmlFor="name">
           Enter Name:
         </label>
         <input id="name" type="text" />
@@ -20,4 +20,4 @@ class App extends React.Component {
   }
 }
 
-ReactDOM.render(<App />, document.getElementById("root"));
+createRoot(document.getElementById("root")).render(<App />);

@@ -1,0 +1,16 @@
+{
+  "name": "learn-react",
+  "private": true,
+  "workspaces": [
+    "components",
+    "events-and-forms",
+    "jsx",
+    "state-and-lifetime"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}
