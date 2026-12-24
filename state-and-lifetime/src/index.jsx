@@ -1,5 +1,5 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import { createRoot } from "react-dom/client";
 import SeasonDisplay from "./components/seasonDisplay";
 import Spinner from "./components/spinner";
 
@@ -30,4 +30,4 @@ class App extends React.Component {
   }
 }
 
-ReactDOM.render(<App />, document.querySelector("#root"));
+createRoot(document.querySelector("#root")).render(<App />);

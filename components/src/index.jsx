@@ -1,7 +1,6 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import { createRoot } from "react-dom/client";
 import Comment from "./components/comment";
-import Faker from "faker";
 import Approve from "./components/approve";
 
 const App = () => {
@@ -12,7 +11,6 @@ const App = () => {
           author="Alexander"
           timeAgo="Today at 4:45PM"
           textComment="Nice blog post!"
-          img={Faker.image.avatar()}
         />
       </Approve>
       <Approve>
@@ -20,7 +18,6 @@ const App = () => {
           author="Sam"
           timeAgo="Today at 2:00PM"
           textComment="Hey man, well done!"
-          img={Faker.image.avatar()}
         />
       </Approve>
 
@@ -29,11 +26,10 @@ const App = () => {
           author="James"
           timeAgo="Yesterday at 5:00PM"
           textComment="You rock!"
-          img={Faker.image.avatar()}
         />
       </Approve>
     </div>
   );
 };
 
-ReactDOM.render(<App />, document.querySelector("#root"));
+createRoot(document.querySelector("#root")).render(<App />);

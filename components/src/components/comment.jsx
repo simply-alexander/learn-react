@@ -4,7 +4,7 @@ const Comment = (props) => {
   return (
     <div className="comment">
       <a href="/" className="avatar">
-        <img alt="avatar" src={props.img} />
+        <span className="ui circular label">{props.author[0]}</span>
       </a>
       <div className="content">
         <a href="/" className="author">
